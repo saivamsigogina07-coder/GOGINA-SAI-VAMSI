@@ -1,0 +1,29 @@
+[
+    {
+        "name": "sai",
+        "description": "i have lost near classroom",
+        "location": "(F 306",
+        "date": "2026-04-15",
+        "contact": "9398594699",
+        "category": "electronics",
+        "status": "lost"
+    },
+    {
+        "name": "jyothi",
+        "description": "id card",
+        "location": "k-mart",
+        "date": "2026-04-18",
+        "contact": "9999999999",
+        "category": "documents",
+        "status": "lost"
+    },
+    {
+        "name": "jyothi",
+        "description": "id card",
+        "location": "near main cateen",
+        "date": "2026-04-20",
+        "contact": "9898989898",
+        "category": "documents",
+        "status": "found"
+    }
+]

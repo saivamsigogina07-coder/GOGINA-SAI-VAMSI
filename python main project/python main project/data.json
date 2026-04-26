@@ -1,0 +1,56 @@
+[
+    {
+        "name": "sai",
+        "description": "",
+        "location": "fed",
+        "date": "6556",
+        "contact": "65569652",
+        "category": "electronic",
+        "status": "lost"
+    },
+    {
+        "name": "sai",
+        "description": "",
+        "location": " kl fed",
+        "date": "56",
+        "contact": "65656",
+        "category": "electronic",
+        "status": "lost"
+    },
+    {
+        "name": "sai",
+        "description": "it is a phone of IQOO NEO 6 in Black colour.",
+        "location": "Near FED",
+        "date": "2026-03-30",
+        "contact": "9398594699",
+        "category": "electronics",
+        "status": "lost"
+    },
+    {
+        "name": "sai",
+        "description": "I have Found a Phone Near K-Mart It is IQOO Mobile",
+        "location": "K-Mart",
+        "date": "2026-04-02",
+        "contact": "98989898989",
+        "category": "electronics",
+        "status": "found"
+    },
+    {
+        "name": "jyothi krishna",
+        "description": "i have lost the a pal blue dot book , it is a space book.",
+        "location": "F-308",
+        "date": "2026-04-05",
+        "contact": "9999999999",
+        "category": "books",
+        "status": "lost"
+    },
+    {
+        "name": "krishna",
+        "description": "i have found somse thing!!",
+        "location": "Near libary Junction.",
+        "date": "2026-04-11",
+        "contact": "6543218971",
+        "category": "stationery",
+        "status": "found"
+    }
+]
